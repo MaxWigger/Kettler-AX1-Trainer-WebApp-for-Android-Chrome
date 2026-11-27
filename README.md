@@ -1,4 +1,4 @@
-AI generated code, readme. private project, no guarantee for nothing
+AI generated code, readme. private project, no guarantee for nothing - in my case it adds training programs to an old bike changing the watts according to training plans via my old android phone which I find really cool. Have fun, copy, extend :)
 # 🚴 Kettler AX1 • WebUSB Smart-Trainer Pro
 
 A lightweight, zero-dependency, single-file web application that turns a classic **Kettler AX1** ergometer into an interactive Smart-Trainer on **Android smartphones** (and desktop browsers) using **WebUSB**.
